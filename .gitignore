@@ -1,0 +1,17 @@
+# Switch game dumps, keys, archives, and built IPAs (NEVER commit)
+*.nsp
+*.xci
+*.nsz
+*.xcz
+*.nca
+*.keys
+prod.keys
+title.keys
+*.rar
+*.zip
+*.7z
+*.ipa
+.env
+.env.*
+.DS_Store
+Thumbs.db
